@@ -1,0 +1,72 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    >
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:layout_margin="5dp"
+        android:background="@drawable/rectangle"
+        android:padding="10dp"
+        >
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="horizontal"
+            android:weightSum="2">
+
+            <TextView
+                android:id="@+id/tv_Word"
+                android:layout_width="fill_parent"
+                android:layout_weight="0.5"
+                android:layout_height="wrap_content"
+                android:text="Bangladesh"
+                android:textStyle="bold"
+                android:textSize="28sp"
+                />
+
+            <ImageView
+                android:id="@+id/iv_Speed"
+                android:layout_width="fill_parent"
+                android:layout_weight="1.5"
+                android:layout_height="50dp"
+                android:src="@android:drawable/ic_lock_silent_mode_off"
+                app:tint="#4B4242"
+                android:clickable="true"
+                android:background="?attr/actionBarItemBackground"
+                />
+
+        </LinearLayout>
+
+
+
+        <TextView
+            android:id="@+id/tv_Meaning"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="mahfjf"
+            android:textSize="25sp"
+            />
+
+        <TextView
+            android:id="@+id/tv_Example"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="This is My Bangladesh"
+            android:textSize="20sp"
+            />
+        <ImageView
+            android:id="@+id/iv_love"
+            android:layout_width="40dp"
+            android:layout_height="40dp"
+            android:src="@drawable/favorite_black"
+            android:clickable="true"
+            android:layout_gravity="right"
+            android:background="?attr/actionBarItemBackground"
+            />
+
+    </LinearLayout>
+</RelativeLayout>
